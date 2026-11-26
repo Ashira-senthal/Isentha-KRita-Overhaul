@@ -1,0 +1,7 @@
+.venv-helper/
+build/
+__pycache__/
+*.pyc
+.pytest_cache/
+krita_plugin/mannequin3d/project_root.txt
+tests/data/_last_rest.png

@@ -1,0 +1,49 @@
+{
+  "format": "poseify-finger-presets",
+  "version": 1,
+  "units": "degrees",
+  "euler_order": "XYZ",
+  "note": "Curl is +X on every finger bone (measured). Values are applied identically to both hands because +X curl has the same sign on the mirrored rig. Each chain lists [proximal, middle, distal] + [thumb_01, thumb_02, thumb_03].",
+  "presets": {
+    "open": {
+      "label": "Open",
+      "fingers": {
+        "thumb":  [[0, 0, 0], [0, 0, 0], [0, 0, 0]],
+        "index":  [[0, 0, 0], [0, 0, 0], [0, 0, 0]],
+        "middle": [[0, 0, 0], [0, 0, 0], [0, 0, 0]],
+        "ring":   [[0, 0, 0], [0, 0, 0], [0, 0, 0]],
+        "pinky":  [[0, 0, 0], [0, 0, 0], [0, 0, 0]]
+      }
+    },
+    "fist": {
+      "label": "Fist",
+      "fingers": {
+        "thumb":  [[35, 0, -15], [45, 0, 0], [40, 0, 0]],
+        "index":  [[80, 0, 0], [90, 0, 0], [60, 0, 0]],
+        "middle": [[80, 0, 0], [95, 0, 0], [65, 0, 0]],
+        "ring":   [[80, 0, 0], [95, 0, 0], [65, 0, 0]],
+        "pinky":  [[80, 0, 0], [95, 0, 0], [65, 0, 0]]
+      }
+    },
+    "point": {
+      "label": "Point",
+      "fingers": {
+        "thumb":  [[30, 0, -20], [35, 0, 0], [30, 0, 0]],
+        "index":  [[0, 0, 0], [0, 0, 0], [0, 0, 0]],
+        "middle": [[80, 0, 0], [95, 0, 0], [65, 0, 0]],
+        "ring":   [[80, 0, 0], [95, 0, 0], [65, 0, 0]],
+        "pinky":  [[80, 0, 0], [95, 0, 0], [65, 0, 0]]
+      }
+    },
+    "relaxed": {
+      "label": "Relaxed",
+      "fingers": {
+        "thumb":  [[15, 0, -10], [20, 0, 0], [15, 0, 0]],
+        "index":  [[25, 0, 0], [35, 0, 0], [25, 0, 0]],
+        "middle": [[25, 0, 0], [40, 0, 0], [30, 0, 0]],
+        "ring":   [[30, 0, 0], [45, 0, 0], [30, 0, 0]],
+        "pinky":  [[35, 0, 0], [50, 0, 0], [35, 0, 0]]
+      }
+    }
+  }
+}

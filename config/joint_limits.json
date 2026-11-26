@@ -1,0 +1,85 @@
+{
+  "format": "poseify-limits",
+  "version": 2,
+  "units": "degrees",
+  "euler_order": "XYZ",
+  "note": [
+    "Bounds are in each bone's OWN local frame (degrees), applied by the helper before FK.",
+    "Axes were measured on assets/mannequin_female.glb, not assumed:",
+    "  * local Y runs along every bone, so Y is a twist axis for limbs,",
+    "  * knees/elbows/ankles/fingers hinge on local X or Z (see comments per joint).",
+    "Policy: ball-and-socket joints (shoulders, hips, spine, neck, head, wrists) travel",
+    "the full -180..180 so a pose is never blocked halfway. Hinge joints (elbows, knees,",
+    "fingers) keep their anatomical range, because bending them past the hinge tears the",
+    "mesh instead of posing it.",
+    "Knee flexion is -X for BOTH legs (anatomical: same direction for left and right).",
+    "Left elbow flexion is +Z and right elbow flexion is -Z (mirrored rig), which is why the",
+    "two forearm entries are not symmetric mirror images of each other.",
+    "Edit this file freely; it is re-read on every helper start."
+  ],
+  "default": {
+    "min": [-180, -180, -180],
+    "max": [180, 180, 180]
+  },
+  "joints": {
+    "hips":       {"min": [-180, -180, -180], "max": [180, 180, 180]},
+    "spine_01":   {"min": [-180, -180, -180], "max": [180, 180, 180]},
+    "spine_02":   {"min": [-180, -180, -180], "max": [180, 180, 180]},
+    "spine_03":   {"min": [-180, -180, -180], "max": [180, 180, 180]},
+    "neck":       {"min": [-180, -180, -180], "max": [180, 180, 180]},
+    "head":       {"min": [-180, -180, -180], "max": [180, 180, 180]},
+
+    "clavicle_l": {"min": [-90, -90, -90], "max": [90, 90, 90]},
+    "clavicle_r": {"min": [-90, -90, -90], "max": [90, 90, 90]},
+    "upperarm_l": {"min": [-180, -180, -180], "max": [180, 180, 180]},
+    "upperarm_r": {"min": [-180, -180, -180], "max": [180, 180, 180]},
+    "forearm_l":  {"min": [-30, -10, -5], "max": [30, 10, 170]},
+    "forearm_r":  {"min": [-30, -10, -170], "max": [30, 10, 5]},
+    "hand_l":     {"min": [-180, -180, -180], "max": [180, 180, 180]},
+    "hand_r":     {"min": [-180, -180, -180], "max": [180, 180, 180]},
+
+    "thumb_01_l": {"min": [-20, -20, -30], "max": [70, 20, 30]},
+    "thumb_02_l": {"min": [0, -10, -15], "max": [80, 10, 15]},
+    "thumb_03_l": {"min": [0, -10, -15], "max": [70, 10, 15]},
+    "thumb_01_r": {"min": [-20, -20, -30], "max": [70, 20, 30]},
+    "thumb_02_r": {"min": [0, -10, -15], "max": [80, 10, 15]},
+    "thumb_03_r": {"min": [0, -10, -15], "max": [70, 10, 15]},
+
+    "index_01_l":  {"min": [-10, -15, -25], "max": [90, 15, 25]},
+    "index_02_l":  {"min": [0, -8, -10], "max": [100, 8, 10]},
+    "index_03_l":  {"min": [0, -8, -10], "max": [80, 8, 10]},
+    "index_01_r":  {"min": [-10, -15, -25], "max": [90, 15, 25]},
+    "index_02_r":  {"min": [0, -8, -10], "max": [100, 8, 10]},
+    "index_03_r":  {"min": [0, -8, -10], "max": [80, 8, 10]},
+
+    "middle_01_l": {"min": [-10, -15, -25], "max": [90, 15, 25]},
+    "middle_02_l": {"min": [0, -8, -10], "max": [100, 8, 10]},
+    "middle_03_l": {"min": [0, -8, -10], "max": [80, 8, 10]},
+    "middle_01_r": {"min": [-10, -15, -25], "max": [90, 15, 25]},
+    "middle_02_r": {"min": [0, -8, -10], "max": [100, 8, 10]},
+    "middle_03_r": {"min": [0, -8, -10], "max": [80, 8, 10]},
+
+    "ring_01_l":   {"min": [-10, -15, -25], "max": [90, 15, 25]},
+    "ring_02_l":   {"min": [0, -8, -10], "max": [100, 8, 10]},
+    "ring_03_l":   {"min": [0, -8, -10], "max": [80, 8, 10]},
+    "ring_01_r":   {"min": [-10, -15, -25], "max": [90, 15, 25]},
+    "ring_02_r":   {"min": [0, -8, -10], "max": [100, 8, 10]},
+    "ring_03_r":   {"min": [0, -8, -10], "max": [80, 8, 10]},
+
+    "pinky_01_l":  {"min": [-10, -15, -25], "max": [90, 15, 25]},
+    "pinky_02_l":  {"min": [0, -8, -10], "max": [100, 8, 10]},
+    "pinky_03_l":  {"min": [0, -8, -10], "max": [80, 8, 10]},
+    "pinky_01_r":  {"min": [-10, -15, -25], "max": [90, 15, 25]},
+    "pinky_02_r":  {"min": [0, -8, -10], "max": [100, 8, 10]},
+    "pinky_03_r":  {"min": [0, -8, -10], "max": [80, 8, 10]},
+
+    "thigh_l":    {"min": [-180, -180, -180], "max": [180, 180, 180]},
+    "thigh_r":    {"min": [-180, -180, -180], "max": [180, 180, 180]},
+    "calf_l":     {"min": [-170, -8, -8], "max": [0, 8, 8]},
+    "calf_r":     {"min": [-170, -8, -8], "max": [0, 8, 8]},
+    "foot_l":     {"min": [-90, -40, -40], "max": [90, 40, 40]},
+    "foot_r":     {"min": [-90, -40, -40], "max": [90, 40, 40]},
+    "toe_l":      {"min": [-45, -8, -8], "max": [90, 8, 8]},
+    "toe_r":      {"min": [-45, -8, -8], "max": [90, 8, 8]}
+  }
+}

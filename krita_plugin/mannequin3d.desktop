@@ -1,0 +1,7 @@
+[Desktop Entry]
+Type=Service
+ServiceTypes=Krita/PythonPlugin
+X-KDE-Library=mannequin3d
+X-Python-2-Compatible=false
+Name=3D Mannequin
+Comment=Rigged 3D posing mannequin in a docker. Rendering runs in a separate helper process.
